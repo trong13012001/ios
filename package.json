@@ -1,6 +1,6 @@
 {
   "name": "@react-native-community/push-notification-ios",
-  "version": "1.7.4",
+  "version": "1.7.5-beta.0",
   "description": "React Native Push Notification API for iOS",
   "main": "js/index.js",
   "types": "index.d.ts",
@@ -18,7 +18,7 @@
     "RNCPushNotificationIOS.podspec"
   ],
   "scripts": {
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "android": "cd example && react-native run-android",
     "ios": "cd example && react-native run-ios",
     "test": "yarn test:flow && yarn test:js",
