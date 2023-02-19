@@ -45,7 +45,7 @@ buck-out/
 *.keystore
 
 # Editor config
-.vscode
 
 # eslintcache
 .eslintcache
+config.bat
