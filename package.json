@@ -18,7 +18,7 @@
     "RNCPushNotificationIOS.podspec"
   ],
   "scripts": {
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "android": "cd example && react-native run-android",
     "ios": "cd example && react-native run-ios",
     "test": "yarn test:flow && yarn test:js",
